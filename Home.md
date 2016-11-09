@@ -1,6 +1,8 @@
 Welcome to the project_juvenile_geoduck_OA wiki!
 
-# Objectives
+# Acclimatization to Ocean Acidification in Juvenile Geoducks
+
+## Objectives
 
 * **Hypothesis 1:** Ocean acidification (low pH) results in a decline in juvenile geoduck growth
 * **Hypothesis 2:** There will be latent effects of exposure to low pH when juvenile geoducks are grown in ambient conditions after initial exposure
