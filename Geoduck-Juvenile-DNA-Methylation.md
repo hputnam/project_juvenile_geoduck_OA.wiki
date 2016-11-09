@@ -11,8 +11,9 @@ Juvenile	|Day153	|0	|0	|0	|4	|4	|4	|4	|4	|4
 
 DNA samples were moved forward for library prep if >1µg and of decent quality.
 
-**Library prep**
-MeDIP enrichment of methylated regons
-BS conversion
-illumina library prep kit
+**Library prep** Includes: 
+
+* MeDIP enrichment of methylated regons
+* BS conversion
+* illumina library prep kit
  
